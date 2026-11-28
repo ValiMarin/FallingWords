@@ -53,6 +53,18 @@ Compatibility with every Android device has not been tested.
 - Rewarded ads for additional lives.
 - Animated UI transitions, sound effects, and visual feedback.
 
+## Screenshots
+
+| Combos and Multi-Life Words | Barriers |
+| --- | --- |
+| <img src="Docs/Images/gameplay-combos.jpeg" alt="Falling Words gameplay showing a combo x8 and words with multiple lives" width="300"> | <img src="Docs/Images/gameplay-barriers.jpeg" alt="Falling Words gameplay showing two timed barriers and falling words" width="300"> |
+
+### Original Google Play Listing
+
+Historical screenshot of the game's original Google Play listing under my name, Marin Vali. The game is no longer available on the store.
+
+<a href="Docs/Images/original-google-play-listing.jpeg"><img src="Docs/Images/original-google-play-listing.jpeg" alt="Historical Google Play listing for Falling Words by Marin Vali" width="400"></a>
+
 ## Technical Overview
 
 - **Engine:** Unity 2021.1.16f1
