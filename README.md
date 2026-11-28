@@ -1,2 +1,73 @@
-# FallingWords
-A Unity word-typing game previously released on Google Play. Original source code and Android gameplay showcase.
+# Falling Words
+
+A mobile word-typing game built with Unity and C#, originally released on Google Play on September 27, 2021.
+
+Type falling words before they reach the bottom of the screen, build color-based combos, and deal with special word types as the difficulty increases.
+
+[▶ Watch the trailer on YouTube](https://www.youtube.com/watch?v=dw5Ij4qEJ9Y)
+
+## About the Project
+
+Falling Words is an earlier project in my development journey that I completed and published on Android. It brings together gameplay systems, UI, progression, persistent saves, audio, and advertising integration.
+
+The game is no longer available on Google Play. This repository presents the project as a portfolio retrospective, preserving the original implementation and documenting what I would approach differently today.
+
+## Features
+
+- Campaign with 20 levels and an additional wave-based game mode.
+- On-screen keyboard and automatic word selection.
+- Color-based scoring and combo mechanics.
+- Special word types, including changing words and words with multiple lives.
+- Barriers that players clear by typing.
+- Word sets for nine languages.
+- Saved progression, high scores, and audio preferences.
+- Rewarded ads for additional lives.
+- Animated UI transitions, sound effects, and visual feedback.
+
+## Technical Overview
+
+- **Engine:** Unity 2021.1.16f1
+- **Language:** C#
+- **Platform:** Android
+- **UI:** Unity UI and TextMesh Pro
+- **Animation:** DOTween
+- **Asynchronous operations:** Coroutines and UniTask
+- **Advertising:** Google Mobile Ads
+
+The gameplay scripts are organized around several systems:
+
+| System | Main scripts |
+| --- | --- |
+| Word spawning and difficulty | `Spawner`, `SpecialSpawner` |
+| Word behavior and selection | `WordSelected`, `LongWordSelected`, `ChangerWord`, `WordBlocker`, `AutoSelect` |
+| Typing input | `KeyboardBtn` |
+| Scoring and combos | `InfoPanel` |
+| Campaign configuration and results | `LevelsGallery`, `GameOver` |
+| Word sets and language selection | `LanguageSO`, `LanguageManager` |
+| Save data | `SaveSystem`, `PackDataSaves` |
+| Audio and advertising | `AudioManager`, `Ads` |
+
+Language word sets are stored in ScriptableObjects. Special word types extend a shared base behavior, while coroutines control spawning and wave progression.
+
+## What I Would Improve Today
+
+This implementation reflects my experience in 2021. Revisiting it today, I would focus on:
+
+- **Explicit game state:** Replace scattered mutable static fields with a clearly owned session state for score, lives, and selection.
+- **Separation of gameplay and UI:** Keep scoring rules and timers independent from the text and panels that display them.
+- **Data-driven level configuration:** Move level parameters into ScriptableObjects instead of configuring them through conditionals and long parameter lists.
+- **More robust saving:** Handle missing or invalid save files and separate persistence from the audio manager.
+- **Resilient ad flows:** Handle loading failures and make the demo playable independently of advertising services.
+- **Maintainability:** Consolidate repeated settings logic, improve naming, and add focused tests for scoring, progression, and save loading.
+
+## Android Build
+
+An original Android build, version 1.0, has been recovered from a device.
+
+A downloadable demo is planned. Installation on a clean device has not yet been verified, and compatibility with other Android devices is not guaranteed.
+
+## Project Status
+
+This is a historical portfolio project rather than an actively maintained release. The source has not yet been rebuilt or runtime-tested as part of preparing this repository.
+
+Third-party libraries and assets remain subject to their respective licenses.
