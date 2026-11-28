@@ -12,6 +12,22 @@ Falling Words is an earlier project in my development journey that I completed a
 
 The game is no longer available on Google Play. This repository presents the project as a portfolio retrospective, preserving the original implementation and documenting what I would approach differently today.
 
+## Android Build
+
+Download and play the original Android version of Falling Words. This is the original game build (version 1.0), preserved from an installed copy, rather than a new build of the source snapshot in this repository.
+
+[Download Falling Words for Android](https://github.com/ValiMarin/FallingWords/releases/download/v1.0.0/FallingWords-1.0-Android.apk)
+
+### Installation
+
+1. Download `FallingWords-1.0-Android.apk` on your Android device.
+2. Open the downloaded file and follow the installation prompts. If requested, allow installation from the browser or file manager used to open the APK.
+3. Launch **Falling Words** and play.
+
+Compatibility with every Android device has not been tested.
+
+[View the original Android release](https://github.com/ValiMarin/FallingWords/releases/tag/v1.0.0)
+
 ## Features
 
 - Campaign with 20 levels and an additional wave-based game mode.
@@ -77,22 +93,6 @@ This implementation reflects my experience in 2021. Revisiting it today, I would
 I designed and programmed the game, created its visual assets, and handled its release on Google Play.
 
 The music and some sound effects were sourced externally.
-
-## Android Build
-
-Download and play the original Android version of Falling Words. This is the original game build (version 1.0), preserved from an installed copy, rather than a new build of the source snapshot in this repository.
-
-[Download Falling Words for Android](https://github.com/ValiMarin/FallingWords/releases/download/v1.0.0/FallingWords-1.0-Android.apk)
-
-### Installation
-
-1. Download `FallingWords-1.0-Android.apk` on your Android device.
-2. Open the downloaded file and follow the installation prompts. If requested, allow installation from the browser or file manager used to open the APK.
-3. Launch **Falling Words** and play.
-
-The recovered build has been confirmed working by the developer. Compatibility with every Android device has not been tested.
-
-[View the original Android release](https://github.com/ValiMarin/FallingWords/releases/tag/v1.0.0)
 
 ## Project Status
 
