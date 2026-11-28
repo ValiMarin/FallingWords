@@ -12,9 +12,15 @@ Falling Words is an earlier project in my development journey that I completed a
 
 The game is no longer available on Google Play. This repository presents the project as a portfolio retrospective, preserving the original implementation and documenting what I would approach differently today.
 
+## My Contribution
+
+I designed and programmed the game, created its visual assets, and handled its release on Google Play.
+
+The music and some sound effects were sourced externally.
+
 ## Android Build
 
-Download and play the original Android version of Falling Words. This is the original game build (version 1.0), preserved from an installed copy, rather than a new build of the source snapshot in this repository.
+Play the original Android release of Falling Words (version 1.0). This is the preserved game build, not a rebuild of the source code presented here.
 
 [Download Falling Words for Android](https://github.com/ValiMarin/FallingWords/releases/download/v1.0.0/FallingWords-1.0-Android.apk)
 
@@ -23,6 +29,13 @@ Download and play the original Android version of Falling Words. This is the ori
 1. Download `FallingWords-1.0-Android.apk` on your Android device.
 2. Open the downloaded file and follow the installation prompts. If requested, allow installation from the browser or file manager used to open the APK.
 3. Launch **Falling Words** and play.
+
+### How to Play
+
+- Tap a falling word to select it.
+- Use the on-screen keyboard to type it before it reaches the bottom.
+- Match the target color to build combos and earn more points.
+- Complete the campaign levels or try the additional wave-based mode.
 
 Compatibility with every Android device has not been tested.
 
@@ -88,13 +101,7 @@ This implementation reflects my experience in 2021. Revisiting it today, I would
 - **Resilient ad flows:** Handle loading failures and make the demo playable independently of advertising services.
 - **Maintainability:** Consolidate repeated settings logic, improve naming, and add focused tests for scoring, progression, and save loading.
 
-## My Contribution
-
-I designed and programmed the game, created its visual assets, and handled its release on Google Play.
-
-The music and some sound effects were sourced externally.
-
 ## Project Status
 
-This is a historical portfolio project rather than an actively maintained release. The source has not yet been rebuilt.
+This repository preserves a historical project for portfolio review. The original Android build is available above.
 
