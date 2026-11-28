@@ -55,6 +55,7 @@ This implementation reflects my experience in 2021. Revisiting it today, I would
 
 - **Explicit game state:** Replace scattered mutable static fields with a clearly owned session state for score, lives, and selection.
 - **Separation of gameplay and UI:** Keep scoring rules and timers independent from the text and panels that display them.
+- **Event-driven communication:** Use explicit gameplay events, such as word completion and life loss, instead of polling shared flags in `Update`. Keep scoring rules in a dedicated gameplay system, with UI and audio reacting to the resulting events.
 - **Data-driven level configuration:** Move level parameters into ScriptableObjects instead of configuring them through conditionals and long parameter lists.
 - **More robust saving:** Handle missing or invalid save files and separate persistence from the audio manager.
 - **Resilient ad flows:** Handle loading failures and make the demo playable independently of advertising services.
