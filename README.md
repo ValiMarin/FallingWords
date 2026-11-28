@@ -93,13 +93,11 @@ These are source snapshots for review, not a standalone Unity project. Scenes, p
 
 This implementation reflects my experience in 2021. Revisiting it today, I would focus on:
 
-- **Explicit game state:** Replace scattered mutable static fields with a clearly owned session state for score, lives, and selection.
-- **Separation of gameplay and UI:** Keep scoring rules and timers independent from the text and panels that display them.
-- **Event-driven communication:** Use explicit gameplay events, such as word completion and life loss, instead of polling shared flags in `Update`. Keep scoring rules in a dedicated gameplay system, with UI and audio reacting to the resulting events.
-- **Data-driven level configuration:** Move level parameters into ScriptableObjects instead of configuring them through conditionals and long parameter lists.
-- **More robust saving:** Handle missing or invalid save files and separate persistence from the audio manager.
-- **Resilient ad flows:** Handle loading failures and make the demo playable independently of advertising services.
-- **Maintainability:** Consolidate repeated settings logic, improve naming, and add focused tests for scoring, progression, and save loading.
+- **Clear ownership of game state:** Replace scattered mutable static fields with a dedicated session state for score, lives, and word selection.
+- **Event-driven gameplay and UI separation:** Use explicit events for word completion and life loss instead of polling shared flags. Keep scoring rules in a gameplay system, with UI and audio reacting to the results.
+- **Data-driven level configuration:** Store level settings in ScriptableObjects instead of hard-coded conditionals and long parameter lists.
+- **Reliable saving and ad flows:** Handle missing or invalid saves, separate persistence from audio initialization, and recover gracefully when ads fail to load.
+- **Maintainability and testing:** Consolidate duplicated logic, improve naming, and add focused tests for scoring, progression, and save loading.
 
 ## Project Status
 
