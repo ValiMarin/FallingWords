@@ -51,7 +51,7 @@ Language word sets are stored in ScriptableObjects. Special word types extend a 
 
 ## Source Code
 
-The original gameplay scripts are organized into documented systems for code review, following the same browsing structure as my [Xaryon project](https://github.com/ValiMarin/Xaryon).
+The original gameplay scripts are grouped by system, with documentation explaining component responsibilities, gameplay flow, and dependencies.
 
 - **[Gameplay](Source/Gameplay/README.md):** spawning, typing, selection, combos, special words, and barriers.
 - **[Progression and Saving](Source/ProgressionAndSaving/README.md):** campaign configuration, grading, unlocks, and persistent data.
