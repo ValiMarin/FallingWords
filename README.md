@@ -58,8 +58,6 @@ The original gameplay scripts are grouped by system, with documentation explaini
 - **[Menus and Languages](Source/MenusAndLanguages/README.md):** navigation, pause controls, instructions, and vocabulary selection.
 - **[Audio and Ads](Source/AudioAndAds/README.md):** audio management and rewarded continuation integration.
 
-Each section provides entry points, component responsibilities, and a walkthrough of the current implementation. [Start with the end-to-end flow](Source/README.md).
-
 These are source snapshots for review, not a standalone Unity project. Scenes, prefabs, artwork, audio, vocabulary assets, and third-party packages are not included. The scripts retain their original behavior and naming.
 
 ## What I Would Improve Today
