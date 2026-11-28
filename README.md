@@ -38,14 +38,14 @@ The gameplay scripts are organized around several systems:
 
 | System | Main scripts |
 | --- | --- |
-| Word spawning and difficulty | `Spawner`, `SpecialSpawner` |
-| Word behavior and selection | `WordSelected`, `LongWordSelected`, `ChangerWord`, `WordBlocker`, `AutoSelect` |
-| Typing input | `KeyboardBtn` |
-| Scoring and combos | `InfoPanel` |
-| Campaign configuration and results | `LevelsGallery`, `GameOver` |
-| Word sets and language selection | `LanguageSO`, `LanguageManager` |
-| Save data | `SaveSystem`, `PackDataSaves` |
-| Audio and advertising | `AudioManager`, `Ads` |
+| Word spawning and difficulty | [Spawner](Source/Gameplay/Spawner.cs), [SpecialSpawner](Source/Gameplay/SpecialSpawner.cs) |
+| Word behavior and selection | [WordSelected](Source/Gameplay/WordSelected.cs), [LongWordSelected](Source/Gameplay/LongWordSelected.cs), [ChangerWord](Source/Gameplay/ChangerWord.cs), [WordBlocker](Source/Gameplay/WordBlocker.cs), [AutoSelect](Source/Gameplay/AutoSelect.cs) |
+| Typing input | [KeyboardBtn](Source/Gameplay/KeyboardBtn.cs) |
+| Scoring and combos | [InfoPanel](Source/Gameplay/InfoPanel.cs) |
+| Campaign configuration and results | [LevelsGallery](Source/ProgressionAndSaving/LevelsGallery.cs), [GameOver](Source/ProgressionAndSaving/GameOver.cs) |
+| Word sets and language selection | [LanguageSO](Source/MenusAndLanguages/LanguageSO.cs), [LanguageManager](Source/MenusAndLanguages/LanguageManager.cs) |
+| Save data | [SaveSystem](Source/ProgressionAndSaving/SaveSystem.cs), [PackDataSaves](Source/ProgressionAndSaving/PackDataSaves.cs) |
+| Audio and advertising | [AudioManager](Source/AudioAndAds/AudioManager.cs), [Ads](Source/AudioAndAds/Ads.cs) |
 
 Language word sets are stored in ScriptableObjects. Special word types extend a shared base behavior, while coroutines control spawning and wave progression.
 
