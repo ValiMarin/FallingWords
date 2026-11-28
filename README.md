@@ -49,6 +49,19 @@ The gameplay scripts are organized around several systems:
 
 Language word sets are stored in ScriptableObjects. Special word types extend a shared base behavior, while coroutines control spawning and wave progression.
 
+## Source Code
+
+The original gameplay scripts are organized into documented systems for code review, following the same browsing structure as my [Xaryon project](https://github.com/ValiMarin/Xaryon).
+
+- **[Gameplay](Source/Gameplay/README.md):** spawning, typing, selection, combos, special words, and barriers.
+- **[Progression and Saving](Source/ProgressionAndSaving/README.md):** campaign configuration, grading, unlocks, and persistent data.
+- **[Menus and Languages](Source/MenusAndLanguages/README.md):** navigation, pause controls, instructions, and vocabulary selection.
+- **[Audio and Ads](Source/AudioAndAds/README.md):** audio management and rewarded continuation integration.
+
+Each section provides entry points, component responsibilities, and a walkthrough of the current implementation. [Start with the end-to-end flow](Source/README.md).
+
+These are source snapshots for review, not a standalone Unity project. Scenes, prefabs, artwork, audio, vocabulary assets, and third-party packages are not included. The scripts retain their original behavior and naming.
+
 ## What I Would Improve Today
 
 This implementation reflects my experience in 2021. Revisiting it today, I would focus on:
@@ -76,3 +89,4 @@ A downloadable demo is planned. Installation on a clean device has not yet been 
 ## Project Status
 
 This is a historical portfolio project rather than an actively maintained release. The source has not yet been rebuilt or runtime-tested as part of preparing this repository.
+

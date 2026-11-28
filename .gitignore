@@ -136,3 +136,15 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local Unity project: this repository publishes documented source snapshots only.
+/Assets/
+/Packages/
+/ProjectSettings/
+/RecoveredBuild/
+/.collabignore
+/.agents/
+/.codex/
+/.aws/
+*.keystore
+*.jks
