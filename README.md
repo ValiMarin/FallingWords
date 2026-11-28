@@ -61,6 +61,12 @@ This implementation reflects my experience in 2021. Revisiting it today, I would
 - **Resilient ad flows:** Handle loading failures and make the demo playable independently of advertising services.
 - **Maintainability:** Consolidate repeated settings logic, improve naming, and add focused tests for scoring, progression, and save loading.
 
+## My Contribution
+
+I designed and programmed the game, created its visual assets, and handled its release on Google Play.
+
+The music and some sound effects were sourced externally.
+
 ## Android Build
 
 An original Android build, version 1.0, has been recovered from a device.
@@ -70,5 +76,3 @@ A downloadable demo is planned. Installation on a clean device has not yet been 
 ## Project Status
 
 This is a historical portfolio project rather than an actively maintained release. The source has not yet been rebuilt or runtime-tested as part of preparing this repository.
-
-Third-party libraries and assets remain subject to their respective licenses.
