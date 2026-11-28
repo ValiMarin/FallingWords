@@ -88,5 +88,5 @@ A downloadable demo is planned. Installation on a clean device has not yet been 
 
 ## Project Status
 
-This is a historical portfolio project rather than an actively maintained release. The source has not yet been rebuilt or runtime-tested as part of preparing this repository.
+This is a historical portfolio project rather than an actively maintained release. The source has not yet been rebuilt.
 
