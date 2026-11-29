@@ -27,8 +27,11 @@ Play the original Android release of Falling Words (version 1.0). This is the pr
 ### Installation
 
 1. Download `FallingWords-1.0-Android.apk` on your Android device.
-2. Open the downloaded file and follow the installation prompts. If requested, allow installation from the browser or file manager used to open the APK.
-3. Launch **Falling Words** and play.
+2. Allow installation from unknown sources for the browser or file manager used to open the APK.
+3. Open the downloaded file and follow the installation prompts.
+4. Launch Falling Words and play.
+
+> **Android Installation Notice:** As this is the original 2021 Android build distributed outside Google Play, security features such as Samsung Auto Blocker and Google Play Protect may prevent installation. If installation is blocked, review your device's security settings and proceed only if you trust the APK. Re-enable any temporarily disabled security features immediately after installation.
 
 ### How to Play
 
